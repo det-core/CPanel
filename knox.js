@@ -33,7 +33,8 @@ import yts from "yt-search"
 import ytdl from '@vreden/youtube_scraper';
 
 // Import functions from lib
-import { runtime, date, tanggal, capital, getRandom, greeting } from "./lib/function.js"
+import "./lib/function.js"
+// These functions are global, so you don't need to import them
 
 //=============================================//
 const datagc = JSON.parse(fsSync.readFileSync("./data/reseller.json"))
